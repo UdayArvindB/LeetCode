@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/UdayArvindB/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/UdayArvindB/LeetCode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/UdayArvindB/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/UdayArvindB/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/UdayArvindB/LeetCode/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/UdayArvindB/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/UdayArvindB/LeetCode/tree/master/0217-contains-duplicate) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/UdayArvindB/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/UdayArvindB/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/UdayArvindB/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/UdayArvindB/LeetCode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/UdayArvindB/LeetCode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/UdayArvindB/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/UdayArvindB/LeetCode/tree/master/0242-valid-anagram) |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/UdayArvindB/LeetCode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/UdayArvindB/LeetCode/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/UdayArvindB/LeetCode/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/UdayArvindB/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/UdayArvindB/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/UdayArvindB/LeetCode/tree/master/0242-valid-anagram) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/UdayArvindB/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -278,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/UdayArvindB/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/UdayArvindB/LeetCode/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/UdayArvindB/LeetCode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/UdayArvindB/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/UdayArvindB/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0912-sort-an-array](https://github.com/UdayArvindB/LeetCode/tree/master/0912-sort-an-array) |
@@ -420,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/UdayArvindB/LeetCode/tree/master/0169-majority-element) |
 | [0992-subarrays-with-k-different-integers](https://github.com/UdayArvindB/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -454,4 +459,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/UdayArvindB/LeetCode/tree/master/0912-sort-an-array) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/UdayArvindB/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
