@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/UdayArvindB/LeetCode/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/UdayArvindB/LeetCode/tree/master/0125-valid-palindrome) |
 | [0165-compare-version-numbers](https://github.com/UdayArvindB/LeetCode/tree/master/0165-compare-version-numbers) |
+| [0224-basic-calculator](https://github.com/UdayArvindB/LeetCode/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/UdayArvindB/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/UdayArvindB/LeetCode/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/UdayArvindB/LeetCode/tree/master/0412-fizz-buzz) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/UdayArvindB/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/UdayArvindB/LeetCode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/UdayArvindB/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/UdayArvindB/LeetCode/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/UdayArvindB/LeetCode/tree/master/0234-palindrome-linked-list) |
 ## Math
 |  |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/UdayArvindB/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/UdayArvindB/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/UdayArvindB/LeetCode/tree/master/0202-happy-number) |
+| [0224-basic-calculator](https://github.com/UdayArvindB/LeetCode/tree/master/0224-basic-calculator) |
 | [0263-ugly-number](https://github.com/UdayArvindB/LeetCode/tree/master/0263-ugly-number) |
 | [0412-fizz-buzz](https://github.com/UdayArvindB/LeetCode/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/UdayArvindB/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -263,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/UdayArvindB/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/UdayArvindB/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/UdayArvindB/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0224-basic-calculator](https://github.com/UdayArvindB/LeetCode/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/UdayArvindB/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/UdayArvindB/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/UdayArvindB/LeetCode/tree/master/0234-palindrome-linked-list) |
