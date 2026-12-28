@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/UdayArvindB/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/UdayArvindB/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/UdayArvindB/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/UdayArvindB/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/UdayArvindB/LeetCode/tree/master/0283-move-zeroes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/UdayArvindB/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/UdayArvindB/LeetCode/tree/master/0410-split-array-largest-sum) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/UdayArvindB/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/UdayArvindB/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/UdayArvindB/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/UdayArvindB/LeetCode/tree/master/0268-missing-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/UdayArvindB/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/UdayArvindB/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/UdayArvindB/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/UdayArvindB/LeetCode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/UdayArvindB/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/UdayArvindB/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/UdayArvindB/LeetCode/tree/master/0268-missing-number) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/UdayArvindB/LeetCode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/UdayArvindB/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/UdayArvindB/LeetCode/tree/master/0560-subarray-sum-equals-k) |
@@ -196,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/UdayArvindB/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/UdayArvindB/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/UdayArvindB/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/UdayArvindB/LeetCode/tree/master/0268-missing-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/UdayArvindB/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0912-sort-an-array](https://github.com/UdayArvindB/LeetCode/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/UdayArvindB/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
@@ -254,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/UdayArvindB/LeetCode/tree/master/0202-happy-number) |
 | [0224-basic-calculator](https://github.com/UdayArvindB/LeetCode/tree/master/0224-basic-calculator) |
 | [0263-ugly-number](https://github.com/UdayArvindB/LeetCode/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/UdayArvindB/LeetCode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/UdayArvindB/LeetCode/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/UdayArvindB/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Stack
@@ -446,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/UdayArvindB/LeetCode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/UdayArvindB/LeetCode/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/UdayArvindB/LeetCode/tree/master/0268-missing-number) |
 ## Manacher
 |  |
 | ------- |
